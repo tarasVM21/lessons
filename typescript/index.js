@@ -1,3 +1,28 @@
 "use strict";
-const message = "TypeScript працює!";
-console.log(message);
+const resultA = {
+    data: [
+        {
+            id: 1,
+            firstName: "Nazar",
+            lastNamme: "Truhan",
+        },
+        {
+            id: 2,
+            firstName: "Jurii",
+            lastNamme: "Horbunov",
+        },
+        {
+            id: 3,
+            firstName: "Olha",
+            lastNamme: "Thumko",
+        },
+    ],
+    statusCode: 200,
+};
+const resultB = {
+    data: [],
+    statusCode: 404,
+    error: "Not Found",
+};
+console.log(resultA);
+console.log(resultB);
